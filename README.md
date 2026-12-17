@@ -1,0 +1,79 @@
+# TAK-ICONS
+
+PNG map icons for TAK clients: 30 incident/feature icons in `IncidentIcons/` and 95 team-role icons in `UserIcons/`. All files are 125 loose PNGs; the repository does not contain an `iconset.xml` or a packaged iconset.
+
+This list is generated from the files in the repository. If you add or rename an icon, update the tables below to match.
+
+## Image size
+
+Every icon is 32 x 32 pixels, except `UserIcons/team-member_Brown.png` (32 x 33).
+
+## IncidentIcons (30)
+
+| Icon | File |
+|---|---|
+| <img src="IncidentIcons/Animal.png" width="32" height="32" alt=""> | `Animal.png` |
+| <img src="IncidentIcons/Area%20Command%20Post.png" width="32" height="32" alt=""> | `Area Command Post.png` |
+| <img src="IncidentIcons/CAP%20Asset%20Report.png" width="32" height="32" alt=""> | `CAP Asset Report.png` |
+| <img src="IncidentIcons/CAP%20Repeater.png" width="32" height="32" alt=""> | `CAP Repeater.png` |
+| <img src="IncidentIcons/CLUE.png" width="32" height="32" alt=""> | `CLUE.png` |
+| <img src="IncidentIcons/Command%20Post.png" width="32" height="32" alt=""> | `Command Post.png` |
+| <img src="IncidentIcons/Crash%20Site.png" width="32" height="32" alt=""> | `Crash Site.png` |
+| <img src="IncidentIcons/ELT%20Signal.png" width="32" height="32" alt=""> | `ELT Signal.png` |
+| <img src="IncidentIcons/EMS.png" width="32" height="32" alt=""> | `EMS.png` |
+| <img src="IncidentIcons/Electrical.png" width="32" height="32" alt=""> | `Electrical.png` |
+| <img src="IncidentIcons/Emergency%20Operations%20Center.png" width="32" height="32" alt=""> | `Emergency Operations Center.png` |
+| <img src="IncidentIcons/Fire.png" width="32" height="32" alt=""> | `Fire.png` |
+| <img src="IncidentIcons/Flood.png" width="32" height="32" alt=""> | `Flood.png` |
+| <img src="IncidentIcons/Hazard%2C%20Haz%20Materials.png" width="32" height="32" alt=""> | `Hazard, Haz Materials.png` |
+| <img src="IncidentIcons/Hazard%2C%20Other.png" width="32" height="32" alt=""> | `Hazard, Other.png` |
+| <img src="IncidentIcons/Helicopter%20Landing%20Zone.png" width="32" height="32" alt=""> | `Helicopter Landing Zone.png` |
+| <img src="IncidentIcons/Incident%20Command%20Post.png" width="32" height="32" alt=""> | `Incident Command Post.png` |
+| <img src="IncidentIcons/Initial%20Planning%20Point.png" width="32" height="32" alt=""> | `Initial Planning Point.png` |
+| <img src="IncidentIcons/Joint%20Operations%20Center.png" width="32" height="32" alt=""> | `Joint Operations Center.png` |
+| <img src="IncidentIcons/Multi-Agency%20Coordination%20Center.png" width="32" height="32" alt=""> | `Multi-Agency Coordination Center.png` |
+| <img src="IncidentIcons/No%20Cellular%20Connection.png" width="32" height="32" alt=""> | `No Cellular Connection.png` |
+| <img src="IncidentIcons/PLT%20SIgnal.png" width="32" height="32" alt=""> | `PLT SIgnal.png` |
+| <img src="IncidentIcons/Placeholder%20Other.png" width="32" height="32" alt=""> | `Placeholder Other.png` |
+| <img src="IncidentIcons/Reporting-Party.png" width="32" height="32" alt=""> | `Reporting-Party.png` |
+| <img src="IncidentIcons/Staging%20Area.png" width="32" height="32" alt=""> | `Staging Area.png` |
+| <img src="IncidentIcons/Structure%2C%20Damaged.png" width="32" height="32" alt=""> | `Structure, Damaged.png` |
+| <img src="IncidentIcons/Structure%2C%20Destroyed.png" width="32" height="32" alt=""> | `Structure, Destroyed.png` |
+| <img src="IncidentIcons/Structure%2C%20Failed.png" width="32" height="32" alt=""> | `Structure, Failed.png` |
+| <img src="IncidentIcons/Structure%2C%20No-Damage.png" width="32" height="32" alt=""> | `Structure, No-Damage.png` |
+| <img src="IncidentIcons/Transportation%2C%20Route%20Block.png" width="32" height="32" alt=""> | `Transportation, Route Block.png` |
+
+## UserIcons (95)
+
+File names follow `<role>_<color>.png`. Roles:
+
+- `team-member` (17 colors)
+- `team-lead` (17 colors)
+- `non-gps-team-member` (17 colors)
+- `non-gps-team-lead` (10 colors)
+- `rto` (17 colors)
+- `sniper` (17 colors)
+
+Which role/color combinations exist (a thumbnail means the file exists, `-` means it does not):
+
+| Color | `team-member` | `team-lead` | `non-gps-team-member` | `non-gps-team-lead` | `rto` | `sniper` |
+|---|---|---|---|---|---|---|
+| Black | <img src="UserIcons/team-member_Black.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Black.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Black.png" width="24" height="24" alt="yes"> | - | <img src="UserIcons/rto_Black.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Black.png" width="24" height="24" alt="yes"> |
+| Blank | <img src="UserIcons/team-member_Blank.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Blank.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Blank.png" width="24" height="24" alt="yes"> | - | <img src="UserIcons/rto_Blank.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Blank.png" width="24" height="24" alt="yes"> |
+| Blue | <img src="UserIcons/team-member_Blue.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Blue.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Blue.png" width="24" height="24" alt="yes"> | - | <img src="UserIcons/rto_Blue.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Blue.png" width="24" height="24" alt="yes"> |
+| Brown | <img src="UserIcons/team-member_Brown.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Brown.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Brown.png" width="24" height="24" alt="yes"> | - | <img src="UserIcons/rto_Brown.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Brown.png" width="24" height="24" alt="yes"> |
+| Cyan | <img src="UserIcons/team-member_Cyan.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Cyan.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Cyan.png" width="24" height="24" alt="yes"> | - | <img src="UserIcons/rto_Cyan.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Cyan.png" width="24" height="24" alt="yes"> |
+| Dark Blue | <img src="UserIcons/team-member_Dark%20Blue.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Dark%20Blue.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Dark%20Blue.png" width="24" height="24" alt="yes"> | - | <img src="UserIcons/rto_Dark%20Blue.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Dark%20Blue.png" width="24" height="24" alt="yes"> |
+| Dark Green | <img src="UserIcons/team-member_Dark%20Green.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Dark%20Green.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Dark%20Green.png" width="24" height="24" alt="yes"> | - | <img src="UserIcons/rto_Dark%20Green.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Dark%20Green.png" width="24" height="24" alt="yes"> |
+| Green | <img src="UserIcons/team-member_Green.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Green.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Green.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-lead_Green.png" width="24" height="24" alt="yes"> | <img src="UserIcons/rto_Green.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Green.png" width="24" height="24" alt="yes"> |
+| Grey | <img src="UserIcons/team-member_Grey.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Grey.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Grey.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-lead_Grey.png" width="24" height="24" alt="yes"> | <img src="UserIcons/rto_Grey.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Grey.png" width="24" height="24" alt="yes"> |
+| Magenta | <img src="UserIcons/team-member_Magenta.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Magenta.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Magenta.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-lead_Magenta.png" width="24" height="24" alt="yes"> | <img src="UserIcons/rto_Magenta.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Magenta.png" width="24" height="24" alt="yes"> |
+| Maroon | <img src="UserIcons/team-member_Maroon.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Maroon.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Maroon.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-lead_Maroon.png" width="24" height="24" alt="yes"> | <img src="UserIcons/rto_Maroon.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Maroon.png" width="24" height="24" alt="yes"> |
+| Orange | <img src="UserIcons/team-member_Orange.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Orange.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Orange.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-lead_Orange.png" width="24" height="24" alt="yes"> | <img src="UserIcons/rto_Orange.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Orange.png" width="24" height="24" alt="yes"> |
+| Purple | <img src="UserIcons/team-member_Purple.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Purple.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Purple.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-lead_Purple.png" width="24" height="24" alt="yes"> | <img src="UserIcons/rto_Purple.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Purple.png" width="24" height="24" alt="yes"> |
+| Red | <img src="UserIcons/team-member_Red.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Red.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Red.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-lead_Red.png" width="24" height="24" alt="yes"> | <img src="UserIcons/rto_Red.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Red.png" width="24" height="24" alt="yes"> |
+| Teal | <img src="UserIcons/team-member_Teal.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Teal.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Teal.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-lead_Teal.png" width="24" height="24" alt="yes"> | <img src="UserIcons/rto_Teal.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Teal.png" width="24" height="24" alt="yes"> |
+| White | <img src="UserIcons/team-member_White.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_White.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_White.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-lead_White.png" width="24" height="24" alt="yes"> | <img src="UserIcons/rto_White.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_White.png" width="24" height="24" alt="yes"> |
+| Yellow | <img src="UserIcons/team-member_Yellow.png" width="24" height="24" alt="yes"> | <img src="UserIcons/team-lead_Yellow.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-member_Yellow.png" width="24" height="24" alt="yes"> | <img src="UserIcons/non-gps-team-lead_Yellow.png" width="24" height="24" alt="yes"> | <img src="UserIcons/rto_Yellow.png" width="24" height="24" alt="yes"> | <img src="UserIcons/sniper_Yellow.png" width="24" height="24" alt="yes"> |
+
+`non-gps-team-lead` has no Black, Blank, Blue, Brown, Cyan, Dark Blue, Dark Green variants.
