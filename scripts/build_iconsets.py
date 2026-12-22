@@ -20,7 +20,7 @@ PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 ICONSETS = [
     # Same uid the CAP plugins and the TAK-Esri integration already put on markers.
     ("IncidentIcons", "Incident Icons",
-     "412c43f948b1664a3a0b513336b6c32382b13289a6ed2e91dd31e23d9d52a683", 12),
+     "412c43f948b1664a3a0b513336b6c32382b13289a6ed2e91dd31e23d9d52a683", 13),
     # sha256("jpat-12/TAK-ICONS/User Icons")
     ("UserIcons", "User Icons",
      "53c8e300de5e3f77687830daa2eccdb7e64b82dc170eb4fe14b5dbde06a07471", 1),

@@ -1,6 +1,6 @@
 # TAK-ICONS
 
-PNG map icons for TAK clients: 30 incident/feature icons in `IncidentIcons/` and 95 team-role icons in `UserIcons/`. Ready-to-import iconset zips are in `dist/`.
+PNG map icons for TAK clients: 33 incident/feature icons in `IncidentIcons/` and 95 team-role icons in `UserIcons/`. Ready-to-import iconset zips are in `dist/`.
 
 This list is generated from the files in the repository. If you add or rename an icon, update the tables below to match.
 
@@ -27,16 +27,24 @@ python3 -m unittest discover -s tests
 Don't rename or delete an icon that is in use, and never change a UID: markers already on maps
 point at them. That is why the misspelled `PLT SIgnal.png` keeps its name.
 
+## Where the icons come from
+
+Most incident icons are based on the NAPSG Foundation symbol library, which asks for credit
+(CC BY 4.0). [`SOURCES.md`](SOURCES.md) has the credit line, the vector original for each icon and
+the names used in the older `CAP-Incident_Icons` repository.
+
 ## Image size
 
 Every icon is 32 x 32 pixels, except `UserIcons/team-member_Brown.png` (32 x 33).
 
-## IncidentIcons (30)
+## IncidentIcons (33)
 
 | Icon | File |
 |---|---|
 | <img src="IncidentIcons/Animal.png" width="32" height="32" alt=""> | `Animal.png` |
+| <img src="IncidentIcons/Area%20Command.png" width="32" height="32" alt=""> | `Area Command.png` |
 | <img src="IncidentIcons/Area%20Command%20Post.png" width="32" height="32" alt=""> | `Area Command Post.png` |
+| <img src="IncidentIcons/Blockage-STOP.png" width="32" height="32" alt=""> | `Blockage-STOP.png` |
 | <img src="IncidentIcons/CAP%20Asset%20Report.png" width="32" height="32" alt=""> | `CAP Asset Report.png` |
 | <img src="IncidentIcons/CAP%20Repeater.png" width="32" height="32" alt=""> | `CAP Repeater.png` |
 | <img src="IncidentIcons/CLUE.png" width="32" height="32" alt=""> | `CLUE.png` |
@@ -51,6 +59,7 @@ Every icon is 32 x 32 pixels, except `UserIcons/team-member_Brown.png` (32 x 33)
 | <img src="IncidentIcons/Hazard%2C%20Haz%20Materials.png" width="32" height="32" alt=""> | `Hazard, Haz Materials.png` |
 | <img src="IncidentIcons/Hazard%2C%20Other.png" width="32" height="32" alt=""> | `Hazard, Other.png` |
 | <img src="IncidentIcons/Helicopter%20Landing%20Zone.png" width="32" height="32" alt=""> | `Helicopter Landing Zone.png` |
+| <img src="IncidentIcons/Incident%20Command%20Post%20-%20Other.png" width="32" height="32" alt=""> | `Incident Command Post - Other.png` |
 | <img src="IncidentIcons/Incident%20Command%20Post.png" width="32" height="32" alt=""> | `Incident Command Post.png` |
 | <img src="IncidentIcons/Initial%20Planning%20Point.png" width="32" height="32" alt=""> | `Initial Planning Point.png` |
 | <img src="IncidentIcons/Joint%20Operations%20Center.png" width="32" height="32" alt=""> | `Joint Operations Center.png` |
