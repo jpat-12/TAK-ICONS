@@ -1,19 +1,43 @@
 # TAK-ICONS
 
-PNG map icons for TAK clients: 33 incident/feature icons in `IncidentIcons/` and 95 team-role icons in `UserIcons/`. Ready-to-import iconset zips are in `dist/`.
+Map icons for incidents and team members, ready to use in TAK apps. There are 33 incident icons (fire, flood, command
+post, crash site and more) and 95 team-member icons in different roles and colors.
 
-This list is generated from the files in the repository. If you add or rename an icon, update the tables below to match.
+<img src="IncidentIcons/Fire.png" width="48" alt="Fire"> <img src="IncidentIcons/Flood.png" width="48" alt="Flood"> <img src="IncidentIcons/Command%20Post.png" width="48" alt="Command post"> <img src="IncidentIcons/Crash%20Site.png" width="48" alt="Crash site"> <img src="IncidentIcons/Helicopter%20Landing%20Zone.png" width="48" alt="Helicopter landing zone"> <img src="UserIcons/team-member_Blue.png" width="48" alt="Team member, blue"> <img src="UserIcons/team-lead_Orange.png" width="48" alt="Team lead, orange">
+
+**New to TAK?** TAK (Team Awareness Kit) is a family of map apps that show a team where everyone is. ATAK is the
+Android one. An **iconset** is a zip file of map icons that you import into the app.
 
 ## Install
 
-| Iconset | Zip | UID |
-|---|---|---|
-| Incident Icons | [`dist/Incident Icons.zip`](dist/Incident%20Icons.zip) | `412c43f948b1664a3a0b513336b6c32382b13289a6ed2e91dd31e23d9d52a683` |
-| User Icons | [`dist/User Icons.zip`](dist/User%20Icons.zip) | `53c8e300de5e3f77687830daa2eccdb7e64b82dc170eb4fe14b5dbde06a07471` |
+1. Download one or both zips. On the page that opens, choose **Download raw file**. Don't unzip them.
 
-Import the zip in ATAK with **Import Manager**, or upload it wherever your TAK client manages
-iconsets. In CoT, an icon is `<usericon iconsetpath="<UID>/<iconset name>/<file name>"/>`, for
-example `412c43f9…/Incident Icons/Fire.png`.
+   | Iconset | Download |
+   |---|---|
+   | Incident Icons | [`Incident Icons.zip`](dist/Incident%20Icons.zip) |
+   | User Icons | [`User Icons.zip`](dist/User%20Icons.zip) |
+
+2. Copy the zip to your device.
+3. In ATAK, open **Import Manager**, choose the local file and select the zip. Other TAK apps have their own place
+   for iconsets: import the same zip there.
+4. To use an icon, place a point on the map and choose the iconset by name when you pick the icon.
+
+Everyone who should see the icons needs to import the same zip. Without it, a marker shows a default icon.
+
+## See every icon
+
+- [Incident icons](#incidenticons-33)
+- [User icons](#usericons-95)
+
+## For developers: using the icons in CoT
+
+CoT (Cursor on Target) is the message format that TAK apps share. An icon is
+`<usericon iconsetpath="<UID>/<iconset name>/<file name>"/>`, for example `412c43f9…/Incident Icons/Fire.png`.
+
+| Iconset | UID |
+|---|---|
+| Incident Icons | `412c43f948b1664a3a0b513336b6c32382b13289a6ed2e91dd31e23d9d52a683` |
+| User Icons | `53c8e300de5e3f77687830daa2eccdb7e64b82dc170eb4fe14b5dbde06a07471` |
 
 ## Changing icons
 
@@ -36,6 +60,8 @@ the names used in the older `CAP-Incident_Icons` repository.
 ## Image size
 
 Every icon is 32 x 32 pixels, except `UserIcons/team-member_Brown.png` (32 x 33).
+
+This list is written from the files in the repository. If you add or rename an icon, update the tables below.
 
 ## IncidentIcons (33)
 
