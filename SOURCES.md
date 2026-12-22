@@ -58,8 +58,8 @@ doesn't match the CC BY 4.0 on NAPSG's library page. NAPSG's
 
 ## User icons
 
-The origin of the `UserIcons` drawings isn't recorded. They follow ATAK's role markers (team lead,
-RTO, sniper, no GPS) but are not the same image files.
+The 95 `UserIcons` drawings came directly from [TAK.gov](https://tak.gov), according to this
+repository's owner.
 
 ## Icons from CAP-Incident_Icons
 
