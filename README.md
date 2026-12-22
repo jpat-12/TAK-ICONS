@@ -1,8 +1,31 @@
 # TAK-ICONS
 
-PNG map icons for TAK clients: 30 incident/feature icons in `IncidentIcons/` and 95 team-role icons in `UserIcons/`. All files are 125 loose PNGs; the repository does not contain an `iconset.xml` or a packaged iconset.
+PNG map icons for TAK clients: 30 incident/feature icons in `IncidentIcons/` and 95 team-role icons in `UserIcons/`. Ready-to-import iconset zips are in `dist/`.
 
 This list is generated from the files in the repository. If you add or rename an icon, update the tables below to match.
+
+## Install
+
+| Iconset | Zip | UID |
+|---|---|---|
+| Incident Icons | [`dist/Incident Icons.zip`](dist/Incident%20Icons.zip) | `412c43f948b1664a3a0b513336b6c32382b13289a6ed2e91dd31e23d9d52a683` |
+| User Icons | [`dist/User Icons.zip`](dist/User%20Icons.zip) | `53c8e300de5e3f77687830daa2eccdb7e64b82dc170eb4fe14b5dbde06a07471` |
+
+Import the zip in ATAK with **Import Manager**, or upload it wherever your TAK client manages
+iconsets. In CoT, an icon is `<usericon iconsetpath="<UID>/<iconset name>/<file name>"/>`, for
+example `412c43f9…/Incident Icons/Fire.png`.
+
+## Changing icons
+
+Add or replace PNGs, raise that iconset's version in `scripts/build_iconsets.py`, then run:
+
+```bash
+python3 scripts/build_iconsets.py
+python3 -m unittest discover -s tests
+```
+
+Don't rename or delete an icon that is in use, and never change a UID: markers already on maps
+point at them. That is why the misspelled `PLT SIgnal.png` keeps its name.
 
 ## Image size
 
