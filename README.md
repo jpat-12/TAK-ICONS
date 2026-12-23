@@ -1,19 +1,76 @@
 # TAK-ICONS
 
-PNG map icons for TAK clients: 30 incident/feature icons in `IncidentIcons/` and 95 team-role icons in `UserIcons/`. All files are 125 loose PNGs; the repository does not contain an `iconset.xml` or a packaged iconset.
+Map icons for incidents and team members, ready to use in TAK apps. There are 33 incident icons (fire, flood, command
+post, crash site and more) and 95 team-member icons in different roles and colors.
 
-This list is generated from the files in the repository. If you add or rename an icon, update the tables below to match.
+<img src="IncidentIcons/Fire.png" width="48" alt="Fire"> <img src="IncidentIcons/Flood.png" width="48" alt="Flood"> <img src="IncidentIcons/Command%20Post.png" width="48" alt="Command post"> <img src="IncidentIcons/Crash%20Site.png" width="48" alt="Crash site"> <img src="IncidentIcons/Helicopter%20Landing%20Zone.png" width="48" alt="Helicopter landing zone"> <img src="UserIcons/team-member_Blue.png" width="48" alt="Team member, blue"> <img src="UserIcons/team-lead_Orange.png" width="48" alt="Team lead, orange">
+
+**New to TAK?** TAK (Team Awareness Kit) is a family of map apps that show a team where everyone is. ATAK is the
+Android one. An **iconset** is a zip file of map icons that you import into the app.
+
+## Install
+
+1. Download one or both zips. On the page that opens, choose **Download raw file**. Don't unzip them.
+
+   | Iconset | Download |
+   |---|---|
+   | Incident Icons | [`Incident Icons.zip`](dist/Incident%20Icons.zip) |
+   | User Icons | [`User Icons.zip`](dist/User%20Icons.zip) |
+
+2. Copy the zip to your device.
+3. In ATAK, open **Import Manager**, choose the local file and select the zip. Other TAK apps have their own place
+   for iconsets: import the same zip there.
+4. To use an icon, place a point on the map and choose the iconset by name when you pick the icon.
+
+Everyone who should see the icons needs to import the same zip. Without it, a marker shows a default icon.
+
+## See every icon
+
+- [Incident icons](#incidenticons-33)
+- [User icons](#usericons-95)
+
+## For developers: using the icons in CoT
+
+CoT (Cursor on Target) is the message format that TAK apps share. An icon is
+`<usericon iconsetpath="<UID>/<iconset name>/<file name>"/>`, for example `412c43f9…/Incident Icons/Fire.png`.
+
+| Iconset | UID |
+|---|---|
+| Incident Icons | `412c43f948b1664a3a0b513336b6c32382b13289a6ed2e91dd31e23d9d52a683` |
+| User Icons | `53c8e300de5e3f77687830daa2eccdb7e64b82dc170eb4fe14b5dbde06a07471` |
+
+## Changing icons
+
+Add or replace PNGs, raise that iconset's version in `scripts/build_iconsets.py`, then run:
+
+```bash
+python3 scripts/build_iconsets.py
+python3 -m unittest discover -s tests
+```
+
+Don't rename or delete an icon that is in use, and never change a UID: markers already on maps
+point at them. That is why the misspelled `PLT SIgnal.png` keeps its name.
+
+## Where the icons come from
+
+Most incident icons are based on the NAPSG Foundation symbol library, which asks for credit
+(CC BY 4.0). [`SOURCES.md`](SOURCES.md) has the credit line, the vector original for each icon and
+the names used in the older `CAP-Incident_Icons` repository.
 
 ## Image size
 
 Every icon is 32 x 32 pixels, except `UserIcons/team-member_Brown.png` (32 x 33).
 
-## IncidentIcons (30)
+This list is written from the files in the repository. If you add or rename an icon, update the tables below.
+
+## IncidentIcons (33)
 
 | Icon | File |
 |---|---|
 | <img src="IncidentIcons/Animal.png" width="32" height="32" alt=""> | `Animal.png` |
+| <img src="IncidentIcons/Area%20Command.png" width="32" height="32" alt=""> | `Area Command.png` |
 | <img src="IncidentIcons/Area%20Command%20Post.png" width="32" height="32" alt=""> | `Area Command Post.png` |
+| <img src="IncidentIcons/Blockage-STOP.png" width="32" height="32" alt=""> | `Blockage-STOP.png` |
 | <img src="IncidentIcons/CAP%20Asset%20Report.png" width="32" height="32" alt=""> | `CAP Asset Report.png` |
 | <img src="IncidentIcons/CAP%20Repeater.png" width="32" height="32" alt=""> | `CAP Repeater.png` |
 | <img src="IncidentIcons/CLUE.png" width="32" height="32" alt=""> | `CLUE.png` |
@@ -28,6 +85,7 @@ Every icon is 32 x 32 pixels, except `UserIcons/team-member_Brown.png` (32 x 33)
 | <img src="IncidentIcons/Hazard%2C%20Haz%20Materials.png" width="32" height="32" alt=""> | `Hazard, Haz Materials.png` |
 | <img src="IncidentIcons/Hazard%2C%20Other.png" width="32" height="32" alt=""> | `Hazard, Other.png` |
 | <img src="IncidentIcons/Helicopter%20Landing%20Zone.png" width="32" height="32" alt=""> | `Helicopter Landing Zone.png` |
+| <img src="IncidentIcons/Incident%20Command%20Post%20-%20Other.png" width="32" height="32" alt=""> | `Incident Command Post - Other.png` |
 | <img src="IncidentIcons/Incident%20Command%20Post.png" width="32" height="32" alt=""> | `Incident Command Post.png` |
 | <img src="IncidentIcons/Initial%20Planning%20Point.png" width="32" height="32" alt=""> | `Initial Planning Point.png` |
 | <img src="IncidentIcons/Joint%20Operations%20Center.png" width="32" height="32" alt=""> | `Joint Operations Center.png` |
